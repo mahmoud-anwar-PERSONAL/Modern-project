@@ -1,12 +1,11 @@
 using System;
 using System.Windows.Forms;
-
-namespace dentalclinicprojecttreatments {
+namespace DentalClinicManagementSystem {
     internal static class Program {
         [STAThread] private static void Main() {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new TreatmentForm());
+            Application.Run(new LoginForm());
         }
     }
 }
