@@ -1,0 +1,10 @@
+C:\Users\original\Downloads\DentalClinic_Combined_v2\DentalClinic_Combined\Appointments\bin\Release\AppointmentsForm.exe.config
+C:\Users\original\Downloads\DentalClinic_Combined_v2\DentalClinic_Combined\Appointments\bin\Release\AppointmentsForm.exe
+C:\Users\original\Downloads\DentalClinic_Combined_v2\DentalClinic_Combined\Appointments\bin\Release\AppointmentsForm.pdb
+C:\Users\original\Downloads\DentalClinic_Combined_v2\DentalClinic_Combined\Appointments\obj\Release\Appointments.csproj.AssemblyReference.cache
+C:\Users\original\Downloads\DentalClinic_Combined_v2\DentalClinic_Combined\Appointments\obj\Release\AppointmentsForm.AppointmentsForm.resources
+C:\Users\original\Downloads\DentalClinic_Combined_v2\DentalClinic_Combined\Appointments\obj\Release\AppointmentsForm.Properties.Resources.resources
+C:\Users\original\Downloads\DentalClinic_Combined_v2\DentalClinic_Combined\Appointments\obj\Release\Appointments.csproj.GenerateResource.cache
+C:\Users\original\Downloads\DentalClinic_Combined_v2\DentalClinic_Combined\Appointments\obj\Release\Appointments.csproj.CoreCompileInputs.cache
+C:\Users\original\Downloads\DentalClinic_Combined_v2\DentalClinic_Combined\Appointments\obj\Release\AppointmentsForm.exe
+C:\Users\original\Downloads\DentalClinic_Combined_v2\DentalClinic_Combined\Appointments\obj\Release\AppointmentsForm.pdb
